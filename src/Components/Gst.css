@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.gst-container {
+  min-height: 100vh;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.gst-card {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.gst-author {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.gst-email {
+  font-weight: normal;
+}
+
+.gst-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gst-field {
+  margin-bottom: 20px;
+}
+
+.gst-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.gst-input,
+.gst-select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d3d3d3;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.gst-input:focus,
+.gst-select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.gst-error {
+  color: red;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.gst-radio-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gst-radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gst-btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.gst-btn {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.calculate-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.reset-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.gst-result {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.result-title {
+  margin-bottom: 15px;
+}
+
+.gst-result p {
+  margin-bottom: 10px;
+}
+
+.gst-footer {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.gst-link {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.gst-link:hover {
+  text-decoration: underline;
+}
